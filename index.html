@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
+<title>HDV · HAN DĪD Visuals — Faraz Ahmed Han</title>
+<link rel="icon" href="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20512%20512%22%20width%3D%22512%22%20height%3D%22512%22%3E%0A%20%20%3Crect%20width%3D%22512%22%20height%3D%22512%22%20rx%3D%22256%22%20fill%3D%22%2309090B%22%2F%3E%0A%20%20%3Ccircle%20cx%3D%22256%22%20cy%3D%22256%22%20r%3D%22240%22%20fill%3D%22none%22%20stroke%3D%22%23D2B256%22%20stroke-width%3D%226%22%2F%3E%0A%20%20%3Ccircle%20cx%3D%22256%22%20cy%3D%22256%22%20r%3D%22224%22%20fill%3D%22none%22%20stroke%3D%22%23D2B256%22%20stroke-width%3D%223%22%2F%3E%0A%20%20%3Ccircle%20cx%3D%22256%22%20cy%3D%22182%22%20r%3D%2296%22%20fill%3D%22%23D2B256%22%2F%3E%0A%20%20%3Cpath%20d%3D%22M174%20236%20C178%20196%2C%20198%20164%2C%20212%20152%20L214%20134%20L228%20144%20C242%20136%2C%20258%20124%2C%20270%20112%20C276%20106%2C%20282%20110%2C%20282%20118%20L280%20132%20C292%20138%2C%20298%20144%2C%20294%20152%20L282%20162%20C288%20182%2C%20286%20212%2C%20274%20238%20C252%20268%2C%20206%20270%2C%20174%20236%20Z%22%20fill%3D%22%2309090B%22%2F%3E%0A%20%20%3Ctext%20x%3D%22256%22%20y%3D%22346%22%20text-anchor%3D%22middle%22%20fill%3D%22%23D2B256%22%20font-family%3D%22Inter%2Csystem-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2276%22%20letter-spacing%3D%2214%22%3EHDV%3C%2Ftext%3E%0A%20%20%3Cline%20x1%3D%22168%22%20y1%3D%22366%22%20x2%3D%22344%22%20y2%3D%22366%22%20stroke%3D%22%23D2B256%22%20stroke-width%3D%222.5%22%2F%3E%0A%20%20%3Ctext%20x%3D%22256%22%20y%3D%22396%22%20text-anchor%3D%22middle%22%20fill%3D%22%23EAE5DC%22%20font-family%3D%22Inter%2Csystem-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22500%22%20font-size%3D%2218%22%20letter-spacing%3D%227%22%3EHAN%20D%C4%AAD%20VISUALS%3C%2Ftext%3E%0A%3C%2Fsvg%3E"/>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#09090B;color:#EAE5DC;font-family:Inter,system-ui,-apple-system,sans-serif;line-height:1.6}
+a{color:#C9A24A;text-decoration:none}.wrap{max-width:1160px;margin:0 auto;padding:24px 18px 64px}
+header{display:flex;align-items:center;justify-content:space-between;padding:14px 0;border-bottom:1px solid #1F1F26}
+.brand{display:flex;align-items:center;gap:12px}.brand img{width:42px;height:42px;border-radius:50%;border:1px solid #C9A24A}
+.eb{font:600 11px monospace;letter-spacing:.2em;text-transform:uppercase;color:#C9A24A}
+h1{font-size:clamp(30px,5vw,52px);line-height:1.1;margin:10px 0}h2{font-size:clamp(22px,3.5vw,32px);margin:40px 0 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:20px}
+.card{background:#111114;border:1px solid #222228;border-radius:16px;overflow:hidden;padding:16px}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:10px;background:#09090B}
+.pill{display:inline-block;padding:4px 10px;border-radius:99px;border:1px solid #C9A24A66;color:#C9A24A;font:11px monospace;margin-top:10px}
+footer{margin-top:56px;padding-top:24px;border-top:1px solid #1F1F26;color:#A19D94;font-size:13px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+</style>
+</head>
+<body>
+<div class="wrap" id="app"></div>
+<script>
+const DATA={"exteriorWorks":[],"graphicWorks":[],"isNight":true,"logoSrc":"data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20512%20512%22%20width%3D%22512%22%20height%3D%22512%22%3E%0A%20%20%3Crect%20width%3D%22512%22%20height%3D%22512%22%20rx%3D%22256%22%20fill%3D%22%2309090B%22%2F%3E%0A%20%20%3Ccircle%20cx%3D%22256%22%20cy%3D%22256%22%20r%3D%22240%22%20fill%3D%22none%22%20stroke%3D%22%23D2B256%22%20stroke-width%3D%226%22%2F%3E%0A%20%20%3Ccircle%20cx%3D%22256%22%20cy%3D%22256%22%20r%3D%22224%22%20fill%3D%22none%22%20stroke%3D%22%23D2B256%22%20stroke-width%3D%223%22%2F%3E%0A%20%20%3Ccircle%20cx%3D%22256%22%20cy%3D%22182%22%20r%3D%2296%22%20fill%3D%22%23D2B256%22%2F%3E%0A%20%20%3Cpath%20d%3D%22M174%20236%20C178%20196%2C%20198%20164%2C%20212%20152%20L214%20134%20L228%20144%20C242%20136%2C%20258%20124%2C%20270%20112%20C276%20106%2C%20282%20110%2C%20282%20118%20L280%20132%20C292%20138%2C%20298%20144%2C%20294%20152%20L282%20162%20C288%20182%2C%20286%20212%2C%20274%20238%20C252%20268%2C%20206%20270%2C%20174%20236%20Z%22%20fill%3D%22%2309090B%22%2F%3E%0A%20%20%3Ctext%20x%3D%22256%22%20y%3D%22346%22%20text-anchor%3D%22middle%22%20fill%3D%22%23D2B256%22%20font-family%3D%22Inter%2Csystem-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2276%22%20letter-spacing%3D%2214%22%3EHDV%3C%2Ftext%3E%0A%20%20%3Cline%20x1%3D%22168%22%20y1%3D%22366%22%20x2%3D%22344%22%20y2%3D%22366%22%20stroke%3D%22%23D2B256%22%20stroke-width%3D%222.5%22%2F%3E%0A%20%20%3Ctext%20x%3D%22256%22%20y%3D%22396%22%20text-anchor%3D%22middle%22%20fill%3D%22%23EAE5DC%22%20font-family%3D%22Inter%2Csystem-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22500%22%20font-size%3D%2218%22%20letter-spacing%3D%227%22%3EHAN%20D%C4%AAD%20VISUALS%3C%2Ftext%3E%0A%3C%2Fsvg%3E"};
+const esc=s=>String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const root=document.getElementById('app');
+root.innerHTML=`
+<header>
+  <div class="brand"><img src="${DATA.logoSrc}" alt="HDV"/><div><strong>HAN DĪD Visuals</strong><div class="eb">Visual Creators · Faraz Ahmed Han</div></div></div>
+  <a href="https://linktr.ee/ahmedfaraz1466" target="_blank" rel="noopener">Linktree ↗</a>
+</header>
+<section style="padding:36px 0 12px">
+  <div class="eb">3D Architectural Exteriors · AutoCAD · Brand Design</div>
+  <h1>Designs built in 3D, shaped by heritage.</h1>
+  <p style="color:#A19D94;max-width:650px">Portfolio of Faraz Ahmed Han — Graphic Designer, 3D Exterior Home Designer &amp; Content Creator rooted in Pakistani, Balochi, and South Asian architectural heritage.</p>
+</section>
+<h2>3D Exterior Works (${DATA.exteriorWorks.length})</h2>
+<div class="grid">${DATA.exteriorWorks.map(p=>`
+  <div class="card">
+    ${p.imgs&&p.imgs[0]?`<img src="${p.imgs[0]}" alt="${esc(p.title)}"/>`:''}
+    <span class="pill">${esc(p.plot||'3D Exterior')} · ${esc(p.tools||'Blender + AutoCAD')}</span>
+    <h3 style="margin:10px 0 6px">${esc(p.title)}</h3>
+    <p style="color:#A19D94;font-size:13px;margin:0">${esc(p.desc)}</p>
+  </div>`).join('')}
+</div>
+<h2>Graphic Design Works (${DATA.graphicWorks.length})</h2>
+<div class="grid">${DATA.graphicWorks.map(g=>`
+  <div class="card">
+    ${g.imgs&&g.imgs[0]?`<img src="${g.imgs[0]}" alt="${esc(g.title)}"/>`:''}
+    <span class="pill">${esc(g.category||'Graphic Design')}</span>
+    <h3 style="margin:10px 0 6px">${esc(g.title)}</h3>
+    <p style="color:#A19D94;font-size:13px;margin:0">${esc(g.desc)}</p>
+  </div>`).join('')}
+</div>
+<footer>
+  <span>© 2026 Faraz Ahmed Han · HDV — HAN DĪD Visuals</span>
+  <span>ahmedfaraz1466@gmail.com · +92 317 1381 935</span>
+</footer>`;
+</script>
+</body>
+</html>

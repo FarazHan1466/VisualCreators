@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <rect width="512" height="512" rx="256" fill="#09090B"/>
+  <circle cx="256" cy="256" r="240" fill="none" stroke="#D2B256" stroke-width="6"/>
+  <circle cx="256" cy="256" r="224" fill="none" stroke="#D2B256" stroke-width="3"/>
+  <circle cx="256" cy="182" r="96" fill="#D2B256"/>
+  <path d="M174 236 C178 196, 198 164, 212 152 L214 134 L228 144 C242 136, 258 124, 270 112 C276 106, 282 110, 282 118 L280 132 C292 138, 298 144, 294 152 L282 162 C288 182, 286 212, 274 238 C252 268, 206 270, 174 236 Z" fill="#09090B"/>
+  <text x="256" y="346" text-anchor="middle" fill="#D2B256" font-family="Inter,system-ui,-apple-system,sans-serif" font-weight="800" font-size="76" letter-spacing="14">HDV</text>
+  <line x1="168" y1="366" x2="344" y2="366" stroke="#D2B256" stroke-width="2.5"/>
+  <text x="256" y="396" text-anchor="middle" fill="#EAE5DC" font-family="Inter,system-ui,-apple-system,sans-serif" font-weight="500" font-size="18" letter-spacing="7">HAN DĪD VISUALS</text>
+</svg>
