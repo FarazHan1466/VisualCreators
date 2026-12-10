@@ -3,60 +3,326 @@
 <head>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
-<title>HDV · HAN DĪD Visuals — Faraz Ahmed Han</title>
+<title>HDV · HAN DĪD Visuals — Visual Creators</title>
 <link rel="icon" href="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20512%20512%22%20width%3D%22512%22%20height%3D%22512%22%3E%0A%20%20%3Crect%20width%3D%22512%22%20height%3D%22512%22%20rx%3D%22256%22%20fill%3D%22%2309090B%22%2F%3E%0A%20%20%3Ccircle%20cx%3D%22256%22%20cy%3D%22256%22%20r%3D%22240%22%20fill%3D%22none%22%20stroke%3D%22%23D2B256%22%20stroke-width%3D%226%22%2F%3E%0A%20%20%3Ccircle%20cx%3D%22256%22%20cy%3D%22256%22%20r%3D%22224%22%20fill%3D%22none%22%20stroke%3D%22%23D2B256%22%20stroke-width%3D%223%22%2F%3E%0A%20%20%3Ccircle%20cx%3D%22256%22%20cy%3D%22182%22%20r%3D%2296%22%20fill%3D%22%23D2B256%22%2F%3E%0A%20%20%3Cpath%20d%3D%22M174%20236%20C178%20196%2C%20198%20164%2C%20212%20152%20L214%20134%20L228%20144%20C242%20136%2C%20258%20124%2C%20270%20112%20C276%20106%2C%20282%20110%2C%20282%20118%20L280%20132%20C292%20138%2C%20298%20144%2C%20294%20152%20L282%20162%20C288%20182%2C%20286%20212%2C%20274%20238%20C252%20268%2C%20206%20270%2C%20174%20236%20Z%22%20fill%3D%22%2309090B%22%2F%3E%0A%20%20%3Ctext%20x%3D%22256%22%20y%3D%22346%22%20text-anchor%3D%22middle%22%20fill%3D%22%23D2B256%22%20font-family%3D%22Inter%2Csystem-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2276%22%20letter-spacing%3D%2214%22%3EHDV%3C%2Ftext%3E%0A%20%20%3Cline%20x1%3D%22168%22%20y1%3D%22366%22%20x2%3D%22344%22%20y2%3D%22366%22%20stroke%3D%22%23D2B256%22%20stroke-width%3D%222.5%22%2F%3E%0A%20%20%3Ctext%20x%3D%22256%22%20y%3D%22396%22%20text-anchor%3D%22middle%22%20fill%3D%22%23EAE5DC%22%20font-family%3D%22Inter%2Csystem-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22500%22%20font-size%3D%2218%22%20letter-spacing%3D%227%22%3EHAN%20D%C4%AAD%20VISUALS%3C%2Ftext%3E%0A%3C%2Fsvg%3E"/>
+<link rel="apple-touch-icon" href="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20512%20512%22%20width%3D%22512%22%20height%3D%22512%22%3E%0A%20%20%3Crect%20width%3D%22512%22%20height%3D%22512%22%20rx%3D%22256%22%20fill%3D%22%2309090B%22%2F%3E%0A%20%20%3Ccircle%20cx%3D%22256%22%20cy%3D%22256%22%20r%3D%22240%22%20fill%3D%22none%22%20stroke%3D%22%23D2B256%22%20stroke-width%3D%226%22%2F%3E%0A%20%20%3Ccircle%20cx%3D%22256%22%20cy%3D%22256%22%20r%3D%22224%22%20fill%3D%22none%22%20stroke%3D%22%23D2B256%22%20stroke-width%3D%223%22%2F%3E%0A%20%20%3Ccircle%20cx%3D%22256%22%20cy%3D%22182%22%20r%3D%2296%22%20fill%3D%22%23D2B256%22%2F%3E%0A%20%20%3Cpath%20d%3D%22M174%20236%20C178%20196%2C%20198%20164%2C%20212%20152%20L214%20134%20L228%20144%20C242%20136%2C%20258%20124%2C%20270%20112%20C276%20106%2C%20282%20110%2C%20282%20118%20L280%20132%20C292%20138%2C%20298%20144%2C%20294%20152%20L282%20162%20C288%20182%2C%20286%20212%2C%20274%20238%20C252%20268%2C%20206%20270%2C%20174%20236%20Z%22%20fill%3D%22%2309090B%22%2F%3E%0A%20%20%3Ctext%20x%3D%22256%22%20y%3D%22346%22%20text-anchor%3D%22middle%22%20fill%3D%22%23D2B256%22%20font-family%3D%22Inter%2Csystem-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2276%22%20letter-spacing%3D%2214%22%3EHDV%3C%2Ftext%3E%0A%20%20%3Cline%20x1%3D%22168%22%20y1%3D%22366%22%20x2%3D%22344%22%20y2%3D%22366%22%20stroke%3D%22%23D2B256%22%20stroke-width%3D%222.5%22%2F%3E%0A%20%20%3Ctext%20x%3D%22256%22%20y%3D%22396%22%20text-anchor%3D%22middle%22%20fill%3D%22%23EAE5DC%22%20font-family%3D%22Inter%2Csystem-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22500%22%20font-size%3D%2218%22%20letter-spacing%3D%227%22%3EHAN%20D%C4%AAD%20VISUALS%3C%2Ftext%3E%0A%3C%2Fsvg%3E"/>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#09090B;color:#EAE5DC;font-family:Inter,system-ui,-apple-system,sans-serif;line-height:1.6}
-a{color:#C9A24A;text-decoration:none}.wrap{max-width:1160px;margin:0 auto;padding:24px 18px 64px}
-header{display:flex;align-items:center;justify-content:space-between;padding:14px 0;border-bottom:1px solid #1F1F26}
-.brand{display:flex;align-items:center;gap:12px}.brand img{width:42px;height:42px;border-radius:50%;border:1px solid #C9A24A}
-.eb{font:600 11px monospace;letter-spacing:.2em;text-transform:uppercase;color:#C9A24A}
-h1{font-size:clamp(30px,5vw,52px);line-height:1.1;margin:10px 0}h2{font-size:clamp(22px,3.5vw,32px);margin:40px 0 16px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:20px}
-.card{background:#111114;border:1px solid #222228;border-radius:16px;overflow:hidden;padding:16px}
-.card img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:10px;background:#09090B}
-.pill{display:inline-block;padding:4px 10px;border-radius:99px;border:1px solid #C9A24A66;color:#C9A24A;font:11px monospace;margin-top:10px}
-footer{margin-top:56px;padding-top:24px;border-top:1px solid #1F1F26;color:#A19D94;font-size:13px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+:root{--bg:#09090B;--card:#111114;--bdr:#222228;--ink:#EAE5DC;--mut:#A19D94;--gold:#C9A24A}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,sans-serif;line-height:1.6;overflow-x:hidden;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+a{color:var(--gold);text-decoration:none}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:40;background:rgba(9,9,11,.92);backdrop-filter:blur(12px);border-bottom:1px solid #1A1A20}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand img{width:44px;height:44px;border-radius:50%;border:1px solid var(--gold);object-fit:cover}
+.links{display:flex;gap:22px;font:600 11px monospace;letter-spacing:.18em;text-transform:uppercase}
+.links a{color:var(--mut)}.links a:hover{color:var(--gold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:42px;padding:10px 18px;border-radius:999px;font:700 11px monospace;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;border:1px solid #2C2C35;background:#141418;color:var(--ink);transition:.2s}
+.btn:hover{border-color:var(--gold);color:var(--gold)}
+.btn.gold{background:var(--gold);color:#09090B;border-color:var(--gold)}.btn.gold:hover{background:#D8B258;color:#09090B}
+.eb{font:600 11px monospace;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+h1{font-size:clamp(32px,5vw,56px);line-height:1.08;margin:12px 0;font-weight:800}
+h2{font-size:clamp(24px,3.6vw,36px);margin:6px 0 0;font-weight:700}
+.hero{display:grid;grid-template-columns:1.05fr .95fr;gap:36px;align-items:center;padding:48px 0 64px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;padding-top:20px;margin-top:24px;border-top:1px solid #1C1C24}
+.stage-box{background:var(--card);border:1px solid var(--bdr);border-radius:20px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.7)}
+.stage-top{display:flex;align-items:center;justify-content:space-between;padding:12px 16px;border-bottom:1px solid #1E1E24;background:#0D0D10}
+#three-stage{width:100%;height:350px;cursor:grab;touch-action:pan-y;background:radial-gradient(circle at 50% 35%,#1B1C22,#09090B 78%)}
+.stage-ctl{padding:14px 16px;border-top:1px solid #1E1E24;background:#0D0D10}
+.stage-ctl input[type=range]{width:100%;accent-color:var(--gold);margin:8px 0}
+.pills{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.pills button{padding:7px 6px;border-radius:8px;border:1px solid #22222A;background:#141418;color:var(--mut);font:10px monospace;cursor:pointer}
+.pills button.on{border-color:var(--gold);background:rgba(201,162,74,.15);color:var(--gold)}
+section{padding:64px 0;border-top:1px solid #18181F}
+.grid3{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px;margin-top:28px}
+.grid5{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px;margin-top:28px}
+.card{background:var(--card);border:1px solid var(--bdr);border-radius:18px;overflow:hidden;padding:18px;display:flex;flex-direction:column;justify-content:space-between;gap:14px;transition:transform .25s ease,border-color .25s ease}
+.card:hover{border-color:rgba(201,162,74,.65)}
+.thumb{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:12px;background:#09090B;cursor:pointer}
+.tag{display:inline-block;padding:4px 10px;border-radius:999px;border:1px solid rgba(201,162,74,.45);background:rgba(201,162,74,.1);color:var(--gold);font:11px monospace}
+.flip-stage{perspective:1200px;height:210px;display:flex;align-items:center;justify-content:center;cursor:pointer;user-select:none}
+.flip-inner{position:relative;width:100%;max-width:320px;aspect-ratio:1.75/1;transform-style:preserve-3d;transition:transform .55s cubic-bezier(.22,1,.36,1)}
+.flip-inner.flipped{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;border-radius:14px;overflow:hidden;border:1px solid rgba(201,162,74,.65);background:#0D0E12;box-shadow:0 18px 36px rgba(0,0,0,.8)}
+.face.back{transform:rotateY(180deg);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:16px;text-align:center}
+.face img{width:100%;height:100%;object-fit:cover}
+.contact-box{background:var(--card);border:1px solid #24242C;border-radius:24px;padding:32px;display:grid;grid-template-columns:1.3fr .7fr;gap:28px;align-items:center}
+.lb{position:fixed;inset:0;z-index:90;background:rgba(0,0,0,.92);backdrop-filter:blur(8px);display:none;flex-direction:column;align-items:center;justify-content:center;padding:20px}
+.lb.on{display:flex}.lb img{max-width:92vw;max-height:74vh;border-radius:12px;border:1px solid #2A2A34}
+footer{border-top:1px solid #18181F;padding:32px 0;color:var(--mut);font-size:13px}
+@media(max-width:900px){.hero,.contact-box{grid-template-columns:1fr}.links{display:none}.pills{grid-template-columns:repeat(2,1fr)}}
 </style>
 </head>
 <body>
-<div class="wrap" id="app"></div>
-<script>
-const DATA={"exteriorWorks":[],"graphicWorks":[],"isNight":true,"logoSrc":"data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20512%20512%22%20width%3D%22512%22%20height%3D%22512%22%3E%0A%20%20%3Crect%20width%3D%22512%22%20height%3D%22512%22%20rx%3D%22256%22%20fill%3D%22%2309090B%22%2F%3E%0A%20%20%3Ccircle%20cx%3D%22256%22%20cy%3D%22256%22%20r%3D%22240%22%20fill%3D%22none%22%20stroke%3D%22%23D2B256%22%20stroke-width%3D%226%22%2F%3E%0A%20%20%3Ccircle%20cx%3D%22256%22%20cy%3D%22256%22%20r%3D%22224%22%20fill%3D%22none%22%20stroke%3D%22%23D2B256%22%20stroke-width%3D%223%22%2F%3E%0A%20%20%3Ccircle%20cx%3D%22256%22%20cy%3D%22182%22%20r%3D%2296%22%20fill%3D%22%23D2B256%22%2F%3E%0A%20%20%3Cpath%20d%3D%22M174%20236%20C178%20196%2C%20198%20164%2C%20212%20152%20L214%20134%20L228%20144%20C242%20136%2C%20258%20124%2C%20270%20112%20C276%20106%2C%20282%20110%2C%20282%20118%20L280%20132%20C292%20138%2C%20298%20144%2C%20294%20152%20L282%20162%20C288%20182%2C%20286%20212%2C%20274%20238%20C252%20268%2C%20206%20270%2C%20174%20236%20Z%22%20fill%3D%22%2309090B%22%2F%3E%0A%20%20%3Ctext%20x%3D%22256%22%20y%3D%22346%22%20text-anchor%3D%22middle%22%20fill%3D%22%23D2B256%22%20font-family%3D%22Inter%2Csystem-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2276%22%20letter-spacing%3D%2214%22%3EHDV%3C%2Ftext%3E%0A%20%20%3Cline%20x1%3D%22168%22%20y1%3D%22366%22%20x2%3D%22344%22%20y2%3D%22366%22%20stroke%3D%22%23D2B256%22%20stroke-width%3D%222.5%22%2F%3E%0A%20%20%3Ctext%20x%3D%22256%22%20y%3D%22396%22%20text-anchor%3D%22middle%22%20fill%3D%22%23EAE5DC%22%20font-family%3D%22Inter%2Csystem-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22500%22%20font-size%3D%2218%22%20letter-spacing%3D%227%22%3EHAN%20D%C4%AAD%20VISUALS%3C%2Ftext%3E%0A%3C%2Fsvg%3E"};
-const esc=s=>String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const root=document.getElementById('app');
-root.innerHTML=`
 <header>
-  <div class="brand"><img src="${DATA.logoSrc}" alt="HDV"/><div><strong>HAN DĪD Visuals</strong><div class="eb">Visual Creators · Faraz Ahmed Han</div></div></div>
-  <a href="https://linktr.ee/ahmedfaraz1466" target="_blank" rel="noopener">Linktree ↗</a>
+  <div class="wrap nav">
+    <a href="#top" class="brand">
+      <img src="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20512%20512%22%20width%3D%22512%22%20height%3D%22512%22%3E%0A%20%20%3Crect%20width%3D%22512%22%20height%3D%22512%22%20rx%3D%22256%22%20fill%3D%22%2309090B%22%2F%3E%0A%20%20%3Ccircle%20cx%3D%22256%22%20cy%3D%22256%22%20r%3D%22240%22%20fill%3D%22none%22%20stroke%3D%22%23D2B256%22%20stroke-width%3D%226%22%2F%3E%0A%20%20%3Ccircle%20cx%3D%22256%22%20cy%3D%22256%22%20r%3D%22224%22%20fill%3D%22none%22%20stroke%3D%22%23D2B256%22%20stroke-width%3D%223%22%2F%3E%0A%20%20%3Ccircle%20cx%3D%22256%22%20cy%3D%22182%22%20r%3D%2296%22%20fill%3D%22%23D2B256%22%2F%3E%0A%20%20%3Cpath%20d%3D%22M174%20236%20C178%20196%2C%20198%20164%2C%20212%20152%20L214%20134%20L228%20144%20C242%20136%2C%20258%20124%2C%20270%20112%20C276%20106%2C%20282%20110%2C%20282%20118%20L280%20132%20C292%20138%2C%20298%20144%2C%20294%20152%20L282%20162%20C288%20182%2C%20286%20212%2C%20274%20238%20C252%20268%2C%20206%20270%2C%20174%20236%20Z%22%20fill%3D%22%2309090B%22%2F%3E%0A%20%20%3Ctext%20x%3D%22256%22%20y%3D%22346%22%20text-anchor%3D%22middle%22%20fill%3D%22%23D2B256%22%20font-family%3D%22Inter%2Csystem-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2276%22%20letter-spacing%3D%2214%22%3EHDV%3C%2Ftext%3E%0A%20%20%3Cline%20x1%3D%22168%22%20y1%3D%22366%22%20x2%3D%22344%22%20y2%3D%22366%22%20stroke%3D%22%23D2B256%22%20stroke-width%3D%222.5%22%2F%3E%0A%20%20%3Ctext%20x%3D%22256%22%20y%3D%22396%22%20text-anchor%3D%22middle%22%20fill%3D%22%23EAE5DC%22%20font-family%3D%22Inter%2Csystem-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22500%22%20font-size%3D%2218%22%20letter-spacing%3D%227%22%3EHAN%20D%C4%AAD%20VISUALS%3C%2Ftext%3E%0A%3C%2Fsvg%3E" alt="HDV"/>
+      <div><strong style="display:block;font-size:16px">HAN DĪD Visuals</strong><span class="eb" style="font-size:10px">Visual Creators</span></div>
+    </a>
+    <nav class="links">
+      <a href="#exterior">3D Exteriors</a>
+      <a href="#graphics">3D Card &amp; Graphics</a>
+      <a href="#workflow">Workflow</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Connect</a>
+    </nav>
+    <button class="btn" id="themeBtn">Night HDRI</button>
+  </div>
 </header>
-<section style="padding:36px 0 12px">
-  <div class="eb">3D Architectural Exteriors · AutoCAD · Brand Design</div>
-  <h1>Designs built in 3D, shaped by heritage.</h1>
-  <p style="color:#A19D94;max-width:650px">Portfolio of Faraz Ahmed Han — Graphic Designer, 3D Exterior Home Designer &amp; Content Creator rooted in Pakistani, Balochi, and South Asian architectural heritage.</p>
-</section>
-<h2>3D Exterior Works (${DATA.exteriorWorks.length})</h2>
-<div class="grid">${DATA.exteriorWorks.map(p=>`
-  <div class="card">
-    ${p.imgs&&p.imgs[0]?`<img src="${p.imgs[0]}" alt="${esc(p.title)}"/>`:''}
-    <span class="pill">${esc(p.plot||'3D Exterior')} · ${esc(p.tools||'Blender + AutoCAD')}</span>
-    <h3 style="margin:10px 0 6px">${esc(p.title)}</h3>
-    <p style="color:#A19D94;font-size:13px;margin:0">${esc(p.desc)}</p>
-  </div>`).join('')}
-</div>
-<h2>Graphic Design Works (${DATA.graphicWorks.length})</h2>
-<div class="grid">${DATA.graphicWorks.map(g=>`
-  <div class="card">
-    ${g.imgs&&g.imgs[0]?`<img src="${g.imgs[0]}" alt="${esc(g.title)}"/>`:''}
-    <span class="pill">${esc(g.category||'Graphic Design')}</span>
-    <h3 style="margin:10px 0 6px">${esc(g.title)}</h3>
-    <p style="color:#A19D94;font-size:13px;margin:0">${esc(g.desc)}</p>
-  </div>`).join('')}
-</div>
+
+<main class="wrap" id="top">
+  <div class="hero">
+    <div>
+      <div class="eb">Faraz Ahmed Han · Architectural &amp; Visual Studio</div>
+      <h1>Designs built in <span style="color:var(--gold)">3D</span>, shaped by heritage.</h1>
+      <p style="color:var(--mut);max-width:540px">I’m a graphic designer, 3D exterior home designer, and content creator. I direct cinematic architectural visuals, draft precision AutoCAD layouts, and craft brand identities rooted in Pakistani, Balochi, and wider South Asian heritage.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:22px">
+        <a href="#exterior" class="btn gold">Explore 3D Exteriors</a>
+        <a href="#graphics" class="btn">3D Card Turntable</a>
+      </div>
+      <div class="stats" id="heroStats"></div>
+    </div>
+
+    <div class="stage-box">
+      <div class="stage-top">
+        <span class="eb">3D Blueprint-to-Building Spatial Stage</span>
+        <span class="eb" id="pctLbl">55% Built</span>
+      </div>
+      <div id="three-stage"></div>
+      <div class="stage-ctl">
+        <div style="font:11px monospace;color:var(--mut)">Drag 3D model to orbit · Scrub workflow extrusion</div>
+        <input type="range" id="extRange" min="0.05" max="1" step="0.01" value="0.55"/>
+        <div class="pills" id="stagePills">
+          <button data-v="0.12">01 AutoCAD 2D</button>
+          <button data-v="0.45" class="on">02 Extrusion</button>
+          <button data-v="0.76">03 Louvres &amp; Vines</button>
+          <button data-v="1.0">04 Night HDRI</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <section id="exterior">
+    <div class="eb">Architectural Portfolio</div>
+    <h2>3D Exterior Works</h2>
+    <div class="grid3" id="extGrid"></div>
+  </section>
+
+  <section id="graphics">
+    <div class="eb">Brand Identity · Print · Mockups</div>
+    <h2>Graphic Design &amp; 3D Card Turntable</h2>
+    <div class="grid3" id="gfxGrid"></div>
+  </section>
+
+  <section id="workflow">
+    <div class="eb">Production Pipeline</div>
+    <h2>Software &amp; Technical Stack</h2>
+    <div class="grid5" id="toolGrid"></div>
+  </section>
+
+  <section id="services">
+    <div class="eb">Studio Capabilities</div>
+    <h2>What I Offer</h2>
+    <div class="grid3" id="srvGrid"></div>
+  </section>
+
+  <section id="contact">
+    <div class="contact-box">
+      <div>
+        <div class="eb">Let’s Build Together</div>
+        <h2>Commission a 3D Exterior or Brand System</h2>
+        <p style="color:var(--mut)">Available for residential 3D front elevations, AutoCAD floor plans, and custom brand design projects worldwide.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:18px">
+          <a href="https://linktr.ee/ahmedfaraz1466" target="_blank" rel="noopener" class="btn gold">Open Linktree ↗</a>
+          <a href="https://wa.me/923171381935" target="_blank" rel="noopener" class="btn">WhatsApp</a>
+          <a href="mailto:ahmedfaraz1466@gmail.com" class="btn">ahmedfaraz1466@gmail.com</a>
+        </div>
+      </div>
+      <div style="text-align:center;background:#0B0B0E;border:1px solid #1E1E26;border-radius:18px;padding:24px">
+        <img src="data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20512%20512%22%20width%3D%22512%22%20height%3D%22512%22%3E%0A%20%20%3Crect%20width%3D%22512%22%20height%3D%22512%22%20rx%3D%22256%22%20fill%3D%22%2309090B%22%2F%3E%0A%20%20%3Ccircle%20cx%3D%22256%22%20cy%3D%22256%22%20r%3D%22240%22%20fill%3D%22none%22%20stroke%3D%22%23D2B256%22%20stroke-width%3D%226%22%2F%3E%0A%20%20%3Ccircle%20cx%3D%22256%22%20cy%3D%22256%22%20r%3D%22224%22%20fill%3D%22none%22%20stroke%3D%22%23D2B256%22%20stroke-width%3D%223%22%2F%3E%0A%20%20%3Ccircle%20cx%3D%22256%22%20cy%3D%22182%22%20r%3D%2296%22%20fill%3D%22%23D2B256%22%2F%3E%0A%20%20%3Cpath%20d%3D%22M174%20236%20C178%20196%2C%20198%20164%2C%20212%20152%20L214%20134%20L228%20144%20C242%20136%2C%20258%20124%2C%20270%20112%20C276%20106%2C%20282%20110%2C%20282%20118%20L280%20132%20C292%20138%2C%20298%20144%2C%20294%20152%20L282%20162%20C288%20182%2C%20286%20212%2C%20274%20238%20C252%20268%2C%20206%20270%2C%20174%20236%20Z%22%20fill%3D%22%2309090B%22%2F%3E%0A%20%20%3Ctext%20x%3D%22256%22%20y%3D%22346%22%20text-anchor%3D%22middle%22%20fill%3D%22%23D2B256%22%20font-family%3D%22Inter%2Csystem-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2276%22%20letter-spacing%3D%2214%22%3EHDV%3C%2Ftext%3E%0A%20%20%3Cline%20x1%3D%22168%22%20y1%3D%22366%22%20x2%3D%22344%22%20y2%3D%22366%22%20stroke%3D%22%23D2B256%22%20stroke-width%3D%222.5%22%2F%3E%0A%20%20%3Ctext%20x%3D%22256%22%20y%3D%22396%22%20text-anchor%3D%22middle%22%20fill%3D%22%23EAE5DC%22%20font-family%3D%22Inter%2Csystem-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22500%22%20font-size%3D%2218%22%20letter-spacing%3D%227%22%3EHAN%20D%C4%AAD%20VISUALS%3C%2Ftext%3E%0A%3C%2Fsvg%3E" alt="HDV" style="width:96px;height:96px;border-radius:50%;border:1px solid var(--gold)"/>
+        <div style="font-weight:700;margin-top:10px">Faraz Ahmed Han</div>
+        <div class="eb" style="margin-top:4px">HDV · HAN DĪD Visuals</div>
+      </div>
+    </div>
+  </section>
+</main>
+
 <footer>
-  <span>© 2026 Faraz Ahmed Han · HDV — HAN DĪD Visuals</span>
-  <span>ahmedfaraz1466@gmail.com · +92 317 1381 935</span>
-</footer>`;
+  <div class="wrap" style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:center">
+    <span>© 2026 Faraz Ahmed Han · HDV — HAN DĪD Visuals</span>
+    <span>ahmedfaraz1466@gmail.com · +92 317 1381 935</span>
+  </div>
+</footer>
+
+<div class="lb" id="lb">
+  <img id="lbImg" src="" alt=""/>
+  <div style="margin-top:14px;display:flex;gap:10px;align-items:center">
+    <button class="btn" id="lbPrev">‹ Prev</button>
+    <span id="lbCap" style="font:12px monospace;color:var(--mut)"></span>
+    <button class="btn" id="lbNext">Next ›</button>
+    <button class="btn gold" id="lbClose">Close ✕</button>
+  </div>
+</div>
+
+<script>
+const DATA={"exteriorWorks":[],"graphicWorks":[],"isNight":true,"logoSrc":"data:image/svg+xml;utf8,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20512%20512%22%20width%3D%22512%22%20height%3D%22512%22%3E%0A%20%20%3Crect%20width%3D%22512%22%20height%3D%22512%22%20rx%3D%22256%22%20fill%3D%22%2309090B%22%2F%3E%0A%20%20%3Ccircle%20cx%3D%22256%22%20cy%3D%22256%22%20r%3D%22240%22%20fill%3D%22none%22%20stroke%3D%22%23D2B256%22%20stroke-width%3D%226%22%2F%3E%0A%20%20%3Ccircle%20cx%3D%22256%22%20cy%3D%22256%22%20r%3D%22224%22%20fill%3D%22none%22%20stroke%3D%22%23D2B256%22%20stroke-width%3D%223%22%2F%3E%0A%20%20%3Ccircle%20cx%3D%22256%22%20cy%3D%22182%22%20r%3D%2296%22%20fill%3D%22%23D2B256%22%2F%3E%0A%20%20%3Cpath%20d%3D%22M174%20236%20C178%20196%2C%20198%20164%2C%20212%20152%20L214%20134%20L228%20144%20C242%20136%2C%20258%20124%2C%20270%20112%20C276%20106%2C%20282%20110%2C%20282%20118%20L280%20132%20C292%20138%2C%20298%20144%2C%20294%20152%20L282%20162%20C288%20182%2C%20286%20212%2C%20274%20238%20C252%20268%2C%20206%20270%2C%20174%20236%20Z%22%20fill%3D%22%2309090B%22%2F%3E%0A%20%20%3Ctext%20x%3D%22256%22%20y%3D%22346%22%20text-anchor%3D%22middle%22%20fill%3D%22%23D2B256%22%20font-family%3D%22Inter%2Csystem-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22800%22%20font-size%3D%2276%22%20letter-spacing%3D%2214%22%3EHDV%3C%2Ftext%3E%0A%20%20%3Cline%20x1%3D%22168%22%20y1%3D%22366%22%20x2%3D%22344%22%20y2%3D%22366%22%20stroke%3D%22%23D2B256%22%20stroke-width%3D%222.5%22%2F%3E%0A%20%20%3Ctext%20x%3D%22256%22%20y%3D%22396%22%20text-anchor%3D%22middle%22%20fill%3D%22%23EAE5DC%22%20font-family%3D%22Inter%2Csystem-ui%2C-apple-system%2Csans-serif%22%20font-weight%3D%22500%22%20font-size%3D%2218%22%20letter-spacing%3D%227%22%3EHAN%20D%C4%AAD%20VISUALS%3C%2Ftext%3E%0A%3C%2Fsvg%3E","tools":[{"name":"Blender 3D","role":"Architectural Massing, Geometry Nodes & Cycles HDRI","tag":"Primary 3D Engine"},{"name":"AutoCAD","role":"2D Ground & First Floor Plans, Plot Layouts & Elevations","tag":"CAD Drafting"},{"name":"SketchUp Pro","role":"Rapid Facade Studies, Louvres & Custom Joinery","tag":"3D Modelling"},{"name":"Enscape","role":"Real-Time Sun Path, Material Shaders & Walkthroughs","tag":"Real-Time Render"},{"name":"Photoshop","role":"Color Grading, Print Mockups & Brand Visual Systems","tag":"Post & Print"}],"services":[{"num":"01","title":"3D Exterior Architecture","desc":"Photorealistic residential front elevations, daylight and night cove lighting renders, louvre facades, and botanical material studies tailored to 30×45, 30×60, and 36×60 plots."},{"num":"02","title":"2D AutoCAD Plans & Layouts","desc":"Precision architectural floor plans, furniture layouts, and dimensional working drawings engineered for seamless execution on site."},{"num":"03","title":"Graphic Design & Brand Systems","desc":"Print-ready business cards with QR portfolio integration, social media campaigns, UI landing concepts, and bespoke product mockups."}]};
+const esc=s=>String(s||'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let night=!!DATA.isNight,prog=0.55;
+
+document.getElementById('heroStats').innerHTML=`
+  <div><strong style="font-size:22px">${DATA.exteriorWorks.length||'30×60'}</strong><div style="font:11px monospace;color:var(--mut)">${DATA.exteriorWorks.length?'3D PROJECTS':'PLOT ELEVATIONS'}</div></div>
+  <div><strong style="font-size:22px">${DATA.graphicWorks.length||'CAD + 3D'}</strong><div style="font:11px monospace;color:var(--mut)">${DATA.graphicWorks.length?'GRAPHIC SETS':'DUAL WORKFLOW'}</div></div>
+  <div><strong style="font-size:22px;color:var(--gold)">HDV</strong><div style="font:11px monospace;color:var(--mut)">HAN DĪD VISUALS</div></div>
+`;
+
+// Render 3D Exterior Cards
+const extGrid=document.getElementById('extGrid');
+extGrid.innerHTML=DATA.exteriorWorks.length?DATA.exteriorWorks.map((p,i)=>`
+  <div class="card">
+    <div>
+      ${p.imgs&&p.imgs[0]?`<img class="thumb" data-ext="${i}" src="${p.imgs[0]}" alt="${esc(p.title)}"/>`:''}
+      <div style="margin-top:12px"><span class="tag">${esc(p.plot||'3D Exterior')} · ${esc(p.tools||'Blender + AutoCAD')}</span></div>
+      <h3 style="margin:10px 0 6px">${esc(p.title)}</h3>
+      <p style="color:var(--mut);font-size:13px;margin:0">${esc(p.desc)}</p>
+    </div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap">
+      <button class="btn" data-ext="${i}">Inspect (${(p.imgs||[]).length})</button>
+      ${p.cadImg?`<button class="btn" data-cad="${i}">Toggle CAD</button>`:''}
+    </div>
+  </div>`).join(''):`<div class="card" style="grid-column:1/-1;text-align:center;padding:36px"><strong style="color:var(--gold)">3D Architectural Gallery</strong><p style="color:var(--mut);margin:6px 0 0">Residential 3D front elevations &amp; AutoCAD floor plan studies by Faraz Ahmed Han.</p></div>`;
+
+// Business Card PNG generator for visitor download
+function makeBsCardPng(side){
+  const c=document.createElement('canvas');c.width=1050;c.height=600;const x=c.getContext('2d');
+  x.fillStyle='#0D0E12';x.fillRect(0,0,1050,600);
+  x.strokeStyle='#C9A24A';x.lineWidth=4;x.strokeRect(26,26,998,548);
+  if(side==='front'){
+    x.fillStyle='#38BDF8';x.font='700 46px Inter,sans-serif';x.fillText('FARAZ AHMED HAN',74,140);
+    x.fillStyle='#EAE5DC';x.font='500 22px Inter,sans-serif';x.fillText('3D EXTERIOR & GRAPHIC DESIGNER',76,184);
+    x.fillStyle='#A19D94';x.font='21px monospace';x.fillText('ahmedfaraz1466@gmail.com',74,340);
+    x.fillText('+92 317 1381 935',74,382);x.fillStyle='#C9A24A';x.fillText('linktr.ee/ahmedfaraz1466',74,432);
+  }else{
+    x.strokeStyle='#D2B256';x.lineWidth=4;x.beginPath();x.arc(525,250,120,0,Math.PI*2);x.stroke();
+    x.fillStyle='#D2B256';x.beginPath();x.arc(525,215,52,0,Math.PI*2);x.fill();
+    x.font='800 42px Inter,sans-serif';x.textAlign='center';x.fillText('HDV',525,320);
+    x.fillStyle='#EAE5DC';x.font='500 18px Inter,sans-serif';x.fillText('HAN DĪD VISUALS',525,356);
+  }
+  return c.toDataURL('image/png');
+}
+
+// Render 3D Floating Card Specimen + Graphic Collections
+const gfxGrid=document.getElementById('gfxGrid');
+const specimenHtml=`
+  <div class="card">
+    <div style="display:flex;justify-content:space-between;align-items:center">
+      <span class="tag">Interactive 3D Business Card</span>
+      <button class="btn" style="min-height:32px;padding:6px 12px" data-flip="spec">Flip Back</button>
+    </div>
+    <div class="flip-stage" data-flip="spec">
+      <div class="flip-inner" id="flip-spec">
+        <div class="face" style="padding:18px;display:flex;flex-direction:column;justify-content:space-between">
+          <div><div style="color:#38BDF8;font-weight:800;font-size:16px">FARAZ AHMED HAN</div><div style="font:10px monospace;color:var(--mut)">3D EXTERIOR &amp; GRAPHIC DESIGNER</div></div>
+          <div style="display:flex;justify-content:space-between;align-items:flex-end">
+            <div style="font:10px monospace;color:var(--mut)">ahmedfaraz1466@gmail.com<br><span style="color:var(--gold)">linktr.ee/ahmedfaraz1466</span></div>
+            <img src="${DATA.logoSrc}" style="width:40px;height:40px;border-radius:50%" alt="HDV"/>
+          </div>
+        </div>
+        <div class="face back">
+          <img src="${DATA.logoSrc}" style="width:82px;height:82px;border-radius:50%" alt="HDV"/>
+          <div style="font:10px monospace;color:var(--mut);margin-top:8px">SCAN PORTFOLIO · VISUAL CREATORS</div>
+        </div>
+      </div>
+    </div>
+    <div>
+      <h3 style="margin:0 0 6px">Faraz Ahmed Han — Official Brand Card</h3>
+      <p style="color:var(--mut);font-size:13px;margin:0">Flip front-to-back in 3D or download a crisp PNG business card directly.</p>
+    </div>
+    <button class="btn gold" id="dlSpecCard">Download BS Card</button>
+  </div>`;
+
+gfxGrid.innerHTML=specimenHtml+DATA.graphicWorks.map((g,i)=>`
+  <div class="card">
+    <div style="display:flex;justify-content:space-between;align-items:center">
+      <span class="tag">${esc(g.category||'Graphic Design')}</span>
+      <button class="btn" style="min-height:32px;padding:6px 12px" data-flip="g${i}">Flip Back</button>
+    </div>
+    <div class="flip-stage" data-gfx="${i}">
+      <div class="flip-inner" id="flip-g${i}">
+        <div class="face">${g.imgs&&g.imgs[0]?`<img src="${g.imgs[0]}" alt="${esc(g.title)}"/>`:''}</div>
+        <div class="face back">${g.backImg?`<img src="${g.backImg}" alt="Back"/>`:`<img src="${DATA.logoSrc}" style="width:80px;height:80px;border-radius:50%" alt="HDV"/>`}</div>
+      </div>
+    </div>
+    <div>
+      <h3 style="margin:0 0 6px">${esc(g.title)}</h3>
+      <p style="color:var(--mut);font-size:13px;margin:0">${esc(g.desc)}</p>
+    </div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap">
+      <button class="btn" data-gfx="${i}">Inspect Gallery (${(g.imgs||[]).length})</button>
+      <button class="btn" data-dl-gfx="${i}">Download Card</button>
+    </div>
+  </div>`).join('');
+
+document.getElementById('toolGrid').innerHTML=DATA.tools.map(t=>`<div class="card"><span class="tag">${esc(t.tag)}</span><div><h3 style="margin:8px 0 4px">${esc(t.name)}</h3><p style="color:var(--mut);font-size:12px;margin:0">${esc(t.role)}</p></div></div>`).join('');
+document.getElementById('srvGrid').innerHTML=DATA.services.map(s=>`<div class="card"><span class="eb">${esc(s.num)}</span><h3 style="margin:6px 0">${esc(s.title)}</h3><p style="color:var(--mut);font-size:13px;margin:0">${esc(s.desc)}</p></div>`).join('');
+
+// Lightbox & Card Interactions
+let lbImgs=[],lbIdx=0,lbTitle='';
+function openLb(imgs,idx,title){if(!imgs||!imgs.length)return;lbImgs=imgs;lbIdx=idx||0;lbTitle=title||'';updateLb();document.getElementById('lb').classList.add('on')}
+function updateLb(){document.getElementById('lbImg').src=lbImgs[lbIdx];document.getElementById('lbCap').textContent=`${lbTitle} (${lbIdx+1}/${lbImgs.length})`}
+document.getElementById('lbClose').onclick=()=>document.getElementById('lb').classList.remove('on');
+document.getElementById('lbPrev').onclick=()=>{lbIdx=(lbIdx-1+lbImgs.length)%lbImgs.length;updateLb()};
+document.getElementById('lbNext').onclick=()=>{lbIdx=(lbIdx+1)%lbImgs.length;updateLb()};
+
+document.addEventListener('click',e=>{
+  const fl=e.target.closest('[data-flip]');if(fl){const el=document.getElementById('flip-'+fl.dataset.flip);if(el)el.classList.toggle('flipped');return}
+  const ex=e.target.closest('[data-ext]');if(ex){const p=DATA.exteriorWorks[+ex.dataset.ext];openLb(p.imgs,0,p.title);return}
+  const cd=e.target.closest('[data-cad]');if(cd){const p=DATA.exteriorWorks[+cd.dataset.cad];const img=cd.closest('.card').querySelector('img.thumb');if(img&&p.cadImg){img.src=img.dataset.showingCad==='1'?p.imgs[0]:p.cadImg;img.dataset.showingCad=img.dataset.showingCad==='1'?'0':'1'}return}
+  const gx=e.target.closest('[data-gfx]');if(gx){const g=DATA.graphicWorks[+gx.dataset.gfx];openLb(g.imgs,0,g.title);return}
+  const dg=e.target.closest('[data-dl-gfx]');if(dg){const g=DATA.graphicWorks[+dg.dataset.dlGfx];const a=document.createElement('a');a.href=g.imgs[0]||makeBsCardPng('front');a.download=(g.title||'HDV-Design')+'.png';a.click();return}
+});
+
+document.getElementById('dlSpecCard').onclick=()=>{
+  const flipped=document.getElementById('flip-spec').classList.contains('flipped');
+  const a=document.createElement('a');a.href=makeBsCardPng(flipped?'back':'front');a.download='Faraz-Ahmed-Han-Business-Card.png';a.click();
+};
+
+// Three.js 3D Blueprint-to-Building Spatial Stage
+(function initThree(){
+  const box=document.getElementById('three-stage');if(!box||!window.THREE)return;
+  const scene=new THREE.Scene(),cam=new THREE.PerspectiveCamera(38,box.clientWidth/box.clientHeight,0.1,100);
+  cam.position.set(11.5,9.2,13.5);cam.lookAt(0,2.2,0);
+  const ren=new THREE.WebGLRenderer({antialias:true,alpha:true});ren.setSize(box.clientWidth,box.clientHeight);ren.setPixelRatio(Math.min(devicePixelRatio||1,2));
+  box.appendChild(ren.domElement);
+  const amb=new THREE.AmbientLight('#EAE5DC',0.5),sun=new THREE.DirectionalLight('#FFE4B5',1.5);sun.position.set(10,16,12);scene.add(amb,sun);
+  const grp=new THREE.Group();scene.add(grp);
+  grp.add(new THREE.GridHelper(12,24,'#C9A24A','#26262C'));
+  const m1=new THREE.MeshStandardMaterial({color:'#DCD6CB',roughness:.7}),m2=new THREE.MeshStandardMaterial({color:'#1C1D22',roughness:.6}),mGold=new THREE.MeshStandardMaterial({color:'#C9A24A',metalness:.65,roughness:.35}),mGlass=new THREE.MeshStandardMaterial({color:'#38BDF8',emissive:'#F59E0B',emissiveIntensity:.8,transparent:true,opacity:.85});
+  const b1=new THREE.Mesh(new THREE.BoxGeometry(6.6,2.5,7.6),m1),b2=new THREE.Mesh(new THREE.BoxGeometry(5.8,2.4,6.2),m2),tw=new THREE.Mesh(new THREE.BoxGeometry(1.9,5.7,2.4),m2),gl=new THREE.Mesh(new THREE.BoxGeometry(3.4,1.65,.15),mGlass);
+  tw.position.set(-2.4,2.85,2.2);gl.position.set(.8,3.65,2.72);grp.add(b1,b2,tw,gl);
+  const louvres=new THREE.Group();for(let i=0;i<8;i++){const f=new THREE.Mesh(new THREE.BoxGeometry(.08,4.9,.42),mGold);f.position.set(-3.1+i*.22,2.65,3.45);louvres.add(f)}grp.add(louvres);
+  let drag=false,px=0,ry=-0.45;
+  ren.domElement.addEventListener('pointerdown',e=>{drag=true;px=e.clientX});
+  window.addEventListener('pointermove',e=>{if(drag){ry+=(e.clientX-px)*.008;px=e.clientX}});
+  window.addEventListener('pointerup',()=>drag=false);
+  function loop(){
+    requestAnimationFrame(loop);if(!drag)ry+=.0025;grp.rotation.y=ry;
+    const e1=Math.max(.05,Math.min(1,(prog-.08)/.52)),e2=Math.max(.04,Math.min(1,(prog-.22)/.5));
+    b1.scale.y=e1;b1.position.y=1.25*e1;b2.scale.y=e2;b2.position.y=2.5*e1+1.2*e2;
+    tw.scale.y=e1;tw.position.y=2.85*e1;gl.visible=prog>.36;louvres.visible=prog>.48;
+    amb.intensity=night?.35:.75;sun.intensity=night?.3:1.7;mGlass.emissiveIntensity=night?1.4:.2;
+    ren.render(scene,cam);
+  }loop();
+})();
+
+const range=document.getElementById('extRange'),pctLbl=document.getElementById('pctLbl'),pills=document.querySelectorAll('#stagePills button');
+function setProg(v){prog=v;range.value=v;pctLbl.textContent=Math.round(v*100)+'% Built';pills.forEach(b=>b.classList.toggle('on',Math.abs(+b.dataset.v-v)<.16))}
+range.oninput=e=>setProg(+e.target.value);
+pills.forEach(b=>b.onclick=()=>setProg(+b.dataset.v));
+const themeBtn=document.getElementById('themeBtn');
+themeBtn.onclick=()=>{night=!night;themeBtn.textContent=night?'Night HDRI':'Daylight'};
 </script>
 </body>
 </html>
