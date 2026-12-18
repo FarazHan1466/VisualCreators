@@ -1,6 +1,6 @@
 {
   "brand": "HDV · HAN DĪD Visuals — Visual Creators (Full Backup)",
-  "exportedAt": "2026-12-18T14:38:41.572Z",
+  "exportedAt": "2026-12-18T14:47:49.041Z",
   "totalAssets": 47,
   "assets": [
     {
@@ -18,7 +18,7 @@
       ],
       "description": "A moody architectural exterior study crafted in Blender and AutoCAD. This collection groups the hero 3D night elevation with both Ground Floor and First Floor structural AutoCAD layouts.",
       "isPublic": true,
-      "createdAt": 1797604712614
+      "createdAt": 1797605260364
     },
     {
       "id": "seed_02",
@@ -35,7 +35,7 @@
       ],
       "description": "Ground Floor: Car Porch (16'-6\"×19'-6\"), Formal Drawing Room (13'×14'), Central Lounge (16'×15'-6\"), Kitchen (9'-6\"×10'), and Master Bedrooms (14'×16'). First Floor: Upper Lounge (16'×15'-6\"), Bedrooms (14'×16' & 13'×14'), Upper Kitchen (9'-6\"×10'), and Front Terrace (16'-6\"×12').",
       "isPublic": true,
-      "createdAt": 1797604712617
+      "createdAt": 1797605260366
     },
     {
       "id": "seed_03",
@@ -52,7 +52,7 @@
       ],
       "description": "Upper-Level Layout: Expansive Lounge (16'-6\"×13'), Primary Suite (11'×17'), Secondary Bedroom (12'×17'), Open-Air Terrace (16'-6\"×13'-6\"), and Balcony (5'×5'). Grouped with matching 3D exterior render and CAD floor plans.",
       "isPublic": true,
-      "createdAt": 1797604712619
+      "createdAt": 1797605260368
     },
     {
       "id": "seed_04",
@@ -69,7 +69,7 @@
       ],
       "description": "1,800 sq ft Plot. Ground Floor: Car Porch (16'-6\"×17'), Formal Drawing Room (12'×15'), Family Lounge (15'-6\"×17'), Master Bedroom (14'×16'), and Kitchen (9'-6\"×10'). First Floor: Upper Lounge (15'-6\"×12'), Terrace (16'-6\"×10'), Bedrooms (14'×16' & 12'×14'-6\"), and Front Balcony.",
       "isPublic": true,
-      "createdAt": 1797604712620
+      "createdAt": 1797605260369
     },
     {
       "id": "seed_05",
@@ -85,7 +85,7 @@
       ],
       "description": "High-Density Residential Layout (First Floor): Family Lounge (13'×15'), Front Terrace (13'×13'), Kitchen (11'-6\"×8'), Bedroom 1 (12'×17'), Bedroom 2 (11'×17'), and Bedroom 3 (12'×15'). Drafted with structural grid clarity for straightforward site execution.",
       "isPublic": true,
-      "createdAt": 1797604712622
+      "createdAt": 1797605260371
     },
     {
       "id": "seed_06",
@@ -102,7 +102,7 @@
       ],
       "description": "Corner Plot with Dual Frontage. Ground Floor: Porch (13'×17'-6\"), Drawing Room (12'×15'), Lounge (13'×15'), Kitchen (11'-6\"×8'), Bedrooms (12'×17' & 11'×17'). First Floor: Open Terrace (13'×13'), Drawing Room (12'×15'), Lounge (13'×15'), Kitchen (11'-6\"×8'), and Bedrooms (12'×17' & 11'×17').",
       "isPublic": true,
-      "createdAt": 1797604712623
+      "createdAt": 1797605260372
     },
     {
       "id": "seed_07",
@@ -118,7 +118,7 @@
       ],
       "description": "Official brand mark and visual identity architecture for HDV · HAN DĪD Visuals — Visual Creators by Faraz Ahmed Han. Built around clean architectural geometry, refined letter-spacing, and a timeless dark-and-gold color system used across web, print, and social channels.",
       "isPublic": true,
-      "createdAt": 1797604712625
+      "createdAt": 1797605260374
     },
     {
       "id": "seed_08",
@@ -134,7 +134,7 @@
       ],
       "description": "A curated six-angle architectural perspective collection (P7-1 through P7-6) presenting facade proportions, material balance, glazing rhythm, and site boundary composition across residential projects.",
       "isPublic": true,
-      "createdAt": 1797604712626
+      "createdAt": 1797605260375
     },
     {
       "id": "seed_09",
@@ -150,7 +150,7 @@
       ],
       "description": "Six-frame real-time lighting study (P8-1 through P8-6) exploring Dome HDRI, Nishita sky elevation, dusk-to-night contrast, and warm architectural accent illumination.",
       "isPublic": true,
-      "createdAt": 1797604712627
+      "createdAt": 1797605260377
     },
     {
       "id": "seed_10",
@@ -166,7 +166,7 @@
       ],
       "description": "Bold culinary interface concept showcasing food photography, vibrant framing, and clear visual hierarchy. (Source file: Pizza.png in GraphicWorks/UIWork).",
       "isPublic": true,
-      "createdAt": 1797604712629
+      "createdAt": 1797605260378
     },
     {
       "id": "seed_11",
@@ -182,7 +182,7 @@
       ],
       "description": "Dark-mode gaming console interface concept built around high-contrast cards, status telemetry, and controller-friendly navigation. (Source file: Gaming console Ui design.png in GraphicWorks/UIWork).",
       "isPublic": true,
-      "createdAt": 1797604712630
+      "createdAt": 1797605260380
     },
     {
       "id": "seed_12",
@@ -198,7 +198,7 @@
       ],
       "description": "Athletic footwear product interface highlighting silhouette detail, colorway switching, and editorial typography. (Source file: Nike Shoes.png in GraphicWorks/UIWork).",
       "isPublic": true,
-      "createdAt": 1797604712631
+      "createdAt": 1797605260381
     },
     {
       "id": "seed_13",
@@ -214,7 +214,7 @@
       ],
       "description": "Full landing page layout pairing hero gastronomy visuals with structured menu highlights and calls to action. (Source file: Pizza-Landing-Page-Design.jpg in GraphicWorks/UIWork).",
       "isPublic": true,
-      "createdAt": 1797604712633
+      "createdAt": 1797605260383
     },
     {
       "id": "seed_14",
@@ -230,7 +230,7 @@
       ],
       "description": "Hardware landing page design presenting device form factor, feature callouts, and sleek commercial spacing. (Source file: Motorola-Landing-page.png in GraphicWorks/UIWork).",
       "isPublic": true,
-      "createdAt": 1797604712634
+      "createdAt": 1797605260384
     },
     {
       "id": "seed_15",
@@ -246,7 +246,7 @@
       ],
       "description": "Social media feed mockup presenting campaign graphics inside a clean Facebook post frame. (Source file: 1. Facebook-Post-PSD-Mockup.png in GraphicWorks/Mockups).",
       "isPublic": true,
-      "createdAt": 1797604712635
+      "createdAt": 1797605260386
     },
     {
       "id": "seed_16",
@@ -262,7 +262,7 @@
       ],
       "description": "Sleek laptop presentation mockup designed to showcase web interfaces and digital brand systems. (Source file: 1. Modern-Laptop-PSD-Mockup.png in GraphicWorks/Mockups).",
       "isPublic": true,
-      "createdAt": 1797604712637
+      "createdAt": 1797605260387
     },
     {
       "id": "seed_17",
@@ -278,7 +278,7 @@
       ],
       "description": "Tablet hardware mockup highlighting edge-to-edge display layouts and interactive UI screens. (Source file: 1.-iPad-Pro-PSD-Mockup.png in GraphicWorks/Mockups).",
       "isPublic": true,
-      "createdAt": 1797604712638
+      "createdAt": 1797605260388
     },
     {
       "id": "seed_18",
@@ -294,7 +294,7 @@
       ],
       "description": "Contextual hand-held tablet presentation grounding digital interfaces in real-world use. (Source file: 2.-Tablet-In-Hand-Mockup.png in GraphicWorks/Mockups).",
       "isPublic": true,
-      "createdAt": 1797604712639
+      "createdAt": 1797605260390
     },
     {
       "id": "seed_19",
@@ -310,7 +310,7 @@
       ],
       "description": "Clean MacBook Pro screen mockup for presenting web applications and portfolio layouts. (Source file: 3.-Free-MacBook-Pro.png in GraphicWorks/Mockups).",
       "isPublic": true,
-      "createdAt": 1797604712641
+      "createdAt": 1797605260391
     },
     {
       "id": "seed_20",
@@ -326,7 +326,7 @@
       ],
       "description": "Social post mockup framing short-form visual announcements and campaign creatives. (Source file: 3.Twitter-Post-Mockup.png in GraphicWorks/Mockups).",
       "isPublic": true,
-      "createdAt": 1797604712642
+      "createdAt": 1797605260392
     },
     {
       "id": "seed_21",
@@ -342,7 +342,7 @@
       ],
       "description": "Wide desktop iMac display mockup suited for full-screen web design and editorial showcases. (Source file: 4.-iMac-Screen-Mockup.png in GraphicWorks/Mockups).",
       "isPublic": true,
-      "createdAt": 1797604712643
+      "createdAt": 1797605260394
     },
     {
       "id": "seed_22",
@@ -358,7 +358,7 @@
       ],
       "description": "Minimalist stationery notebook mockup emphasizing clean cover layout and tactile paper tone. (Source file: 5. Clean-Minimalistic-Notebook-Mockup.png in GraphicWorks/Mockups).",
       "isPublic": true,
-      "createdAt": 1797604712645
+      "createdAt": 1797605260395
     },
     {
       "id": "seed_23",
@@ -374,7 +374,7 @@
       ],
       "description": "Editorial notebook mockup displaying identity graphics and print cover compositions. (Source file: 6. Notebook-PSD-Mockup.png in GraphicWorks/Mockups).",
       "isPublic": true,
-      "createdAt": 1797604712646
+      "createdAt": 1797605260397
     },
     {
       "id": "seed_24",
@@ -390,7 +390,7 @@
       ],
       "description": "Screen-based Instagram post mockup presenting square and portrait visual assets cleanly. (Source file: Instagram-Post-On-Screen-Mockup.png in GraphicWorks/Mockups).",
       "isPublic": true,
-      "createdAt": 1797604712647
+      "createdAt": 1797605260398
     },
     {
       "id": "seed_25",
@@ -406,7 +406,7 @@
       ],
       "description": "Custom smartphone case mockup showcasing graphic artwork across a pocket-sized hardware form. (Source file: iPhone-Case-PSD-Mockup.png in GraphicWorks/Mockups).",
       "isPublic": true,
-      "createdAt": 1797604712648
+      "createdAt": 1797605260399
     },
     {
       "id": "seed_26",
@@ -422,7 +422,7 @@
       ],
       "description": "Detailed iPhone protective case presentation highlighting edge trim, camera bump, and print graphics. (Source file: iPhone-PSD-Case-Mockup.png in GraphicWorks/Mockups).",
       "isPublic": true,
-      "createdAt": 1797604712650
+      "createdAt": 1797605260400
     },
     {
       "id": "seed_27",
@@ -438,7 +438,7 @@
       ],
       "description": "iPhone X case mockup framing graphic patterns and brand motifs on a classic silhouette. (Source file: iPhone-X-Case-Mockup.png in GraphicWorks/Mockups).",
       "isPublic": true,
-      "createdAt": 1797604712651
+      "createdAt": 1797605260402
     },
     {
       "id": "seed_28",
@@ -454,7 +454,7 @@
       ],
       "description": "Promotional wearable poster combining dramatic lighting, crisp watch detail, and punchy display type. (Source file: Apple-Smart-Watch-Poster-Design.png in GraphicWorks/AllPosterAndBannner).",
       "isPublic": true,
-      "createdAt": 1797604712652
+      "createdAt": 1797605260403
     },
     {
       "id": "seed_29",
@@ -470,7 +470,7 @@
       ],
       "description": "High-impact food campaign poster highlighting layered burger ingredients and warm appetizing contrast. (Source file: Burger-Poster-Design.png in GraphicWorks/AllPosterAndBannner).",
       "isPublic": true,
-      "createdAt": 1797604712654
+      "createdAt": 1797605260405
     },
     {
       "id": "seed_30",
@@ -486,7 +486,7 @@
       ],
       "description": "Focused culinary graphic composition built for bold menu or social campaign visibility. (Source file: Burger.png in GraphicWorks/AllPosterAndBannner).",
       "isPublic": true,
-      "createdAt": 1797604712655
+      "createdAt": 1797605260406
     },
     {
       "id": "seed_31",
@@ -502,7 +502,7 @@
       ],
       "description": "Rich cafe poster composition balancing roasted tones, steam highlights, and refined headline typography. (Source file: Coffee Poster Design.png in GraphicWorks/AllPosterAndBannner).",
       "isPublic": true,
-      "createdAt": 1797604712656
+      "createdAt": 1797605260407
     },
     {
       "id": "seed_32",
@@ -518,7 +518,7 @@
       ],
       "description": "Warm coffee visual study crafted with moody tonal depth and clean editorial framing. (Source file: Coffee.jpg in GraphicWorks/AllPosterAndBannner).",
       "isPublic": true,
-      "createdAt": 1797604712658
+      "createdAt": 1797605260409
     },
     {
       "id": "seed_33",
@@ -534,7 +534,7 @@
       ],
       "description": "Multi-device showcase banner presenting responsive digital work across screens simultaneously. (Source file: Devices-Mockup.png in GraphicWorks/AllPosterAndBannner).",
       "isPublic": true,
-      "createdAt": 1797604712659
+      "createdAt": 1797605260410
     },
     {
       "id": "seed_34",
@@ -550,7 +550,7 @@
       ],
       "description": "Audio product poster featuring crisp hardware detail, studio lighting, and rhythmic layout balance. (Source file: Earphone Poster Design.png in GraphicWorks/AllPosterAndBannner).",
       "isPublic": true,
-      "createdAt": 1797604712661
+      "createdAt": 1797605260412
     },
     {
       "id": "seed_35",
@@ -566,7 +566,7 @@
       ],
       "description": "High-adrenaline automotive poster emphasizing speed lines, sculpted bodywork, and bold contrast. (Source file: Ferrari Sport Car Poster Design.png in GraphicWorks/AllPosterAndBannner).",
       "isPublic": true,
-      "createdAt": 1797604712662
+      "createdAt": 1797605260413
     },
     {
       "id": "seed_36",
@@ -582,7 +582,7 @@
       ],
       "description": "Gaming headset promotional poster designed with atmospheric lighting and sharp hardware focus. (Source file: Gaming_Headphone_Poster_Design.png in GraphicWorks/AllPosterAndBannner).",
       "isPublic": true,
-      "createdAt": 1797604712663
+      "createdAt": 1797605260414
     },
     {
       "id": "seed_37",
@@ -598,7 +598,7 @@
       ],
       "description": "Mobile wallpaper graphic tailored for Infinix Hot 10 Play using dark-on-light typographic contrast. (Source file: Infinix Hot 10 Play Wallpaper Design Black Text.png in GraphicWorks/AllPosterAndBannner).",
       "isPublic": true,
-      "createdAt": 1797604712665
+      "createdAt": 1797605260416
     },
     {
       "id": "seed_38",
@@ -614,7 +614,7 @@
       ],
       "description": "Mobile wallpaper graphic tailored for Infinix Hot 10 Play using crisp white typography over dark tones. (Source file: Infinix Hot 10 Play Wallpaper Design White Text.jpg in GraphicWorks/AllPosterAndBannner).",
       "isPublic": true,
-      "createdAt": 1797604712667
+      "createdAt": 1797605260418
     },
     {
       "id": "seed_39",
@@ -630,7 +630,7 @@
       ],
       "description": "Event flyer design featuring stylized lighting, clear event hierarchy, and expressive visual accents. (Source file: Ladies Night Flyer Design.jpg in GraphicWorks/AllPosterAndBannner).",
       "isPublic": true,
-      "createdAt": 1797604712668
+      "createdAt": 1797605260419
     },
     {
       "id": "seed_40",
@@ -646,7 +646,7 @@
       ],
       "description": "Presentation board showcasing the coffee poster design in a polished client-ready frame. (Source file: Presentation for Coffee Poster Design.png in GraphicWorks/AllPosterAndBannner).",
       "isPublic": true,
-      "createdAt": 1797604712670
+      "createdAt": 1797605260420
     },
     {
       "id": "seed_41",
@@ -662,7 +662,7 @@
       ],
       "description": "Property marketing poster pairing architectural imagery with structured listing hierarchy. (Source file: Real_State_Poster_Design.png in GraphicWorks/AllPosterAndBannner).",
       "isPublic": true,
-      "createdAt": 1797604712672
+      "createdAt": 1797605260422
     },
     {
       "id": "seed_42",
@@ -678,7 +678,7 @@
       ],
       "description": "Modern smartwatch campaign poster highlighting dial craftsmanship, clean geometry, and bold callouts. (Source file: Smart-Watch-Poster-Design.png in GraphicWorks/AllPosterAndBannner).",
       "isPublic": true,
-      "createdAt": 1797604712674
+      "createdAt": 1797605260423
     },
     {
       "id": "seed_43",
@@ -694,7 +694,7 @@
       ],
       "description": "Dynamic sports car poster built around dramatic reflections, sharp angles, and high-energy composition. (Source file: Sports_Car_Poster_Design.png in GraphicWorks/AllPosterAndBannner).",
       "isPublic": true,
-      "createdAt": 1797604712676
+      "createdAt": 1797605260424
     },
     {
       "id": "seed_44",
@@ -710,7 +710,7 @@
       ],
       "description": "Travel campaign poster presentation combining destination imagery with inviting editorial layout. (Source file: Travel Agency Poster Design Pre.jpg in GraphicWorks/AllPosterAndBannner).",
       "isPublic": true,
-      "createdAt": 1797604712678
+      "createdAt": 1797605260426
     },
     {
       "id": "seed_45",
@@ -726,7 +726,7 @@
       ],
       "description": "Interior furniture campaign poster highlighting clean form, material warmth, and balanced negative space. (Source file: Furniture_poster_design.jpg in GraphicWorks/FurniturePosterDesign).",
       "isPublic": true,
-      "createdAt": 1797604712680
+      "createdAt": 1797605260427
     },
     {
       "id": "seed_46",
@@ -742,7 +742,7 @@
       ],
       "description": "Companion furniture poster composition emphasizing contemporary seating lines and editorial presentation. (Source file: Furniture_poster_design-1.jpg in GraphicWorks/FurniturePosterDesign).",
       "isPublic": true,
-      "createdAt": 1797604712682
+      "createdAt": 1797605260429
     },
     {
       "id": "seed_47",
@@ -758,7 +758,7 @@
       ],
       "description": "Dedicated sofa promotional poster framing upholstery texture, comfort appeal, and clean brand typography. (Source file: Sofa-Poster-Design.png in GraphicWorks/FurniturePosterDesign).",
       "isPublic": true,
-      "createdAt": 1797604712684
+      "createdAt": 1797605260430
     }
   ]
 }
