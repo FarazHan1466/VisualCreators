@@ -1,0 +1,572 @@
+{
+  "exportedAt": "2026-12-15T09:12:40.911Z",
+  "brand": "HAN DĪD VISUALS",
+  "owner": "Faraz Ahmed Han",
+  "officialUrl": "https://farazhan1466.github.io/VisualCreators",
+  "language": "en",
+  "supportedLanguages": [
+    "en",
+    "bal",
+    "ur",
+    "sd",
+    "fa",
+    "tr",
+    "ota",
+    "fr",
+    "de",
+    "es",
+    "it"
+  ],
+  "items": [
+    {
+      "id": "p1",
+      "kind": "architectural",
+      "title": "Night Elevation — Modern 30×45 Residence",
+      "category": "Architectural",
+      "plotFormat": "30×45",
+      "summary": "Contemporary two-story residential exterior featuring a navy cladding column, white pergola fins, olive-grey facade planes, and a decorative steel gate.",
+      "challenge": "Balancing dramatic nocturnal architectural lighting with clean vertical proportions on a compact 30×45 urban plot.",
+      "solution": "Modeled in Blender with warm recessed soffit lighting and paired with complete 2D AutoCAD Ground and First Floor plans.",
+      "tools": [
+        "Blender",
+        "AutoCAD"
+      ],
+      "tags": [
+        "30x45",
+        "Night Elevation",
+        "Blender",
+        "AutoCAD",
+        "Modern Villa"
+      ],
+      "metaTags": [
+        "30×45",
+        "p1",
+        "exterior",
+        "floor plan"
+      ],
+      "primaryImage": "https://lh3.googleusercontent.com/d/121RNZuodNZH1BZZKqUGi4jXVuCGZf5Qt",
+      "galleryImages": [
+        "https://lh3.googleusercontent.com/d/121RNZuodNZH1BZZKqUGi4jXVuCGZf5Qt"
+      ],
+      "cadPlans": [
+        {
+          "label": "Ground Floor Plan",
+          "url": "https://lh3.googleusercontent.com/d/1-oewrkGX1eA_AFzO49EmEDlpIMmb36ox"
+        },
+        {
+          "label": "First Floor Plan",
+          "url": "https://lh3.googleusercontent.com/d/1aT5Z0fqCkl6H-CvBu4tCrRfVSGahylUh"
+        }
+      ],
+      "projectUrl": "",
+      "assets": [],
+      "pinned": true,
+      "sortOrder": 1,
+      "trashed": false
+    },
+    {
+      "id": "p2",
+      "kind": "architectural",
+      "title": "Black Louvre Tower — 30×60 Contemporary Home",
+      "category": "Architectural",
+      "plotFormat": "30×60",
+      "summary": "Tall matte-black vertical louvre tower accented with trailing greenery over textured off-white plaster walls.",
+      "challenge": "Softening a bold dark vertical tower mass so the facade feels inviting and natural.",
+      "solution": "Integrated cascading botanical vines across upper cantilevered planters alongside Ground and First Floor AutoCAD layouts.",
+      "tools": [
+        "Blender",
+        "AutoCAD"
+      ],
+      "tags": [
+        "30x60",
+        "Black Louvre",
+        "Blender",
+        "AutoCAD"
+      ],
+      "metaTags": [
+        "30×60",
+        "p2",
+        "louvres",
+        "vines"
+      ],
+      "primaryImage": "https://lh3.googleusercontent.com/d/1TYKEw6VJhWiVIkzJ09-DVuQm9Duy3U2L",
+      "galleryImages": [
+        "https://lh3.googleusercontent.com/d/1TYKEw6VJhWiVIkzJ09-DVuQm9Duy3U2L"
+      ],
+      "cadPlans": [
+        {
+          "label": "Ground Floor Plan",
+          "url": "https://lh3.googleusercontent.com/d/1_Y1iekcSuvfwf7xgo0TFT8jyi9zfiLwE"
+        },
+        {
+          "label": "First Floor Plan",
+          "url": "https://lh3.googleusercontent.com/d/1v2tyym78r839j3JTbi_LEnu9z31MqzZa"
+        }
+      ],
+      "projectUrl": "",
+      "assets": [],
+      "pinned": false,
+      "sortOrder": 2,
+      "trashed": false
+    },
+    {
+      "id": "p3",
+      "kind": "architectural",
+      "title": "Fins and Vines — 30×60 Minimalist Facade",
+      "category": "Architectural",
+      "plotFormat": "30×60",
+      "summary": "Rhythmic vertical grey architectural fins framing recessed glazing with organic trailing vines from the upper terrace.",
+      "challenge": "Controlling harsh afternoon solar gain while preserving street-facing visual depth.",
+      "solution": "Designed angled vertical louvers in Blender supported by full Ground and First Floor AutoCAD drawings.",
+      "tools": [
+        "Blender",
+        "AutoCAD"
+      ],
+      "tags": [
+        "30x60",
+        "Fins and Vines",
+        "Blender",
+        "AutoCAD"
+      ],
+      "metaTags": [
+        "30×60",
+        "p3",
+        "vertical fins"
+      ],
+      "primaryImage": "https://lh3.googleusercontent.com/d/1oDoidDOvPqV6ZbX-f9zw4DLxXBWlF5EM",
+      "galleryImages": [
+        "https://lh3.googleusercontent.com/d/1oDoidDOvPqV6ZbX-f9zw4DLxXBWlF5EM"
+      ],
+      "cadPlans": [
+        {
+          "label": "Ground Floor Plan",
+          "url": "https://lh3.googleusercontent.com/d/1dacvGm_2eQ87SvwBwfLNLxBM0kvWtLL2"
+        },
+        {
+          "label": "First Floor Plan",
+          "url": "https://lh3.googleusercontent.com/d/1QlsQhny1CQZRHnw3agd0IOHk0IgMdm-y"
+        }
+      ],
+      "projectUrl": "",
+      "assets": [],
+      "pinned": false,
+      "sortOrder": 3,
+      "trashed": false
+    },
+    {
+      "id": "p4",
+      "kind": "architectural",
+      "title": "Terracotta Louvres — 30×60 Warm Elevation",
+      "category": "Architectural",
+      "plotFormat": "30×60",
+      "summary": "Warm terracotta vertical louvres paired with crisp white fins, glass balcony balustrades, and hanging greenery.",
+      "challenge": "Combining earthy terracotta warmth with clean contemporary white geometry.",
+      "solution": "Balanced material contrast in Blender procedural shaders and documented complete 2D floor plans in AutoCAD.",
+      "tools": [
+        "Blender",
+        "AutoCAD"
+      ],
+      "tags": [
+        "30x60",
+        "Terracotta",
+        "Blender",
+        "AutoCAD"
+      ],
+      "metaTags": [
+        "30×60",
+        "p4",
+        "terracotta louvres"
+      ],
+      "primaryImage": "https://lh3.googleusercontent.com/d/1aKecVgUwWKHdxHN_pI3ycBEFNleB0BDr",
+      "galleryImages": [
+        "https://lh3.googleusercontent.com/d/1aKecVgUwWKHdxHN_pI3ycBEFNleB0BDr"
+      ],
+      "cadPlans": [
+        {
+          "label": "Ground Floor Plan",
+          "url": "https://lh3.googleusercontent.com/d/13wsxxDrOTZgm77QL3rG4UtldZN-vIxzo"
+        },
+        {
+          "label": "First Floor Plan",
+          "url": "https://lh3.googleusercontent.com/d/1_CNQqZy4FPnGfIkahafuOKhdkqga1iiY"
+        }
+      ],
+      "projectUrl": "",
+      "assets": [],
+      "pinned": false,
+      "sortOrder": 4,
+      "trashed": false
+    },
+    {
+      "id": "p5",
+      "kind": "architectural",
+      "title": "Blush and Vines — 30×60 Modern Residence",
+      "category": "Architectural",
+      "plotFormat": "30×60",
+      "summary": "Soft blush-toned stucco planes contrasted with a vine-crowned tower, white fin screen, and built-in terrace planter.",
+      "challenge": "Delivering a distinctive pastel exterior palette that stays refined and architectural.",
+      "solution": "Crafted custom matte plaster roughness maps in Blender and coordinated Ground and First Floor AutoCAD plans.",
+      "tools": [
+        "Blender",
+        "AutoCAD"
+      ],
+      "tags": [
+        "30x60",
+        "Blush and Vines",
+        "Blender",
+        "AutoCAD"
+      ],
+      "metaTags": [
+        "30×60",
+        "p5",
+        "blush plaster"
+      ],
+      "primaryImage": "https://lh3.googleusercontent.com/d/18aKJ7_hx0v8z9dv6LGIxFoIx-PF9FobU",
+      "galleryImages": [
+        "https://lh3.googleusercontent.com/d/18aKJ7_hx0v8z9dv6LGIxFoIx-PF9FobU"
+      ],
+      "cadPlans": [
+        {
+          "label": "Ground Floor Plan",
+          "url": "https://lh3.googleusercontent.com/d/1-yYOGcmBsniDvO3TEldwm52nPoQ0WDmu"
+        },
+        {
+          "label": "First Floor Plan",
+          "url": "https://lh3.googleusercontent.com/d/1xd2TGb1xubM_RL0K34ZfrVWbXxbjsi3H"
+        }
+      ],
+      "projectUrl": "",
+      "assets": [],
+      "pinned": false,
+      "sortOrder": 5,
+      "trashed": false
+    },
+    {
+      "id": "p6",
+      "kind": "architectural",
+      "title": "Night Render — 30×60 Stone & Steel Residence",
+      "category": "Architectural",
+      "plotFormat": "30×60",
+      "summary": "Warm illuminated interior glazing, vine-topped stone feature tower, and black metal balcony railings rendered at dusk.",
+      "challenge": "Achieving realistic twilight sky reflections and warm interior glow across double-height windows.",
+      "solution": "Configured physical Nishita sky and IES warm accent lights in Blender with matched 2D AutoCAD floor plans.",
+      "tools": [
+        "Blender",
+        "AutoCAD"
+      ],
+      "tags": [
+        "30x60",
+        "Night Render",
+        "Stone Tower",
+        "Blender",
+        "AutoCAD"
+      ],
+      "metaTags": [
+        "30×60",
+        "p6",
+        "twilight",
+        "stone"
+      ],
+      "primaryImage": "https://lh3.googleusercontent.com/d/1WhNzzfwNtteyRpjHUqF-Knl4No7BD1y8",
+      "galleryImages": [
+        "https://lh3.googleusercontent.com/d/1WhNzzfwNtteyRpjHUqF-Knl4No7BD1y8"
+      ],
+      "cadPlans": [
+        {
+          "label": "Ground Floor Plan",
+          "url": "https://lh3.googleusercontent.com/d/1F9pUK-NPki-wRvmOXBwIZrQRffCKmOpW"
+        },
+        {
+          "label": "First Floor Plan",
+          "url": "https://lh3.googleusercontent.com/d/193BvfKTccc9ZBdwlrkt3TI3bAI7dZ-Wl"
+        }
+      ],
+      "projectUrl": "",
+      "assets": [],
+      "pinned": false,
+      "sortOrder": 6,
+      "trashed": false
+    },
+    {
+      "id": "p7",
+      "kind": "architectural",
+      "title": "Maroon Tower — 36×60 Multi-Angle 3D Elevation",
+      "category": "Architectural",
+      "plotFormat": "36×60",
+      "summary": "Bold maroon cylindrical feature tower and panelled volume with warm timber-slat accents across six 3D exterior views.",
+      "challenge": "Harmonizing a curved cylindrical stair/feature mass with orthogonal contemporary facade framing.",
+      "solution": "Modeled in SketchUp Pro and rendered in Enscape across six daylight and perspective exterior camera angles.",
+      "tools": [
+        "SketchUp Pro",
+        "Enscape"
+      ],
+      "tags": [
+        "36x60",
+        "Maroon Tower",
+        "SketchUp Pro",
+        "Enscape"
+      ],
+      "metaTags": [
+        "36×60",
+        "p7",
+        "cylindrical tower",
+        "3D exterior"
+      ],
+      "primaryImage": "https://lh3.googleusercontent.com/d/1Cic1PMJw22ls_kTZXLPlvrrTz_CTFxrc",
+      "galleryImages": [
+        "https://lh3.googleusercontent.com/d/1Cic1PMJw22ls_kTZXLPlvrrTz_CTFxrc",
+        "https://lh3.googleusercontent.com/d/1qkCcipIsqysZ-5oc_Y-Rp3iyoSHLJaks",
+        "https://lh3.googleusercontent.com/d/13PFtfFOKWEzZ3kx5PVuOD6renz9-SV2U",
+        "https://lh3.googleusercontent.com/d/16qi7hkur3FWzCVBYbPATjbXdLrz8eetF",
+        "https://lh3.googleusercontent.com/d/1UgBq8Jue9SzjjrZ0C2ncCy1tDxYzYdlv",
+        "https://lh3.googleusercontent.com/d/1eBYDEQYsn8qHPk0YCaTkpoRyM20riv7n"
+      ],
+      "cadPlans": [],
+      "projectUrl": "",
+      "assets": [],
+      "pinned": false,
+      "sortOrder": 7,
+      "trashed": false
+    },
+    {
+      "id": "p8",
+      "kind": "architectural",
+      "title": "Orange Fins — 36×60 Contemporary Exterior Series",
+      "category": "Architectural",
+      "plotFormat": "36×60",
+      "summary": "Vibrant orange vertical facade fins, natural stone wall niche, and frameless glass terrace across six 3D views.",
+      "challenge": "Creating an energetic architectural focal point without overwhelming neutral stone and glass surfaces.",
+      "solution": "Built in SketchUp Pro and visualized in Enscape across six comprehensive exterior camera angles.",
+      "tools": [
+        "SketchUp Pro",
+        "Enscape"
+      ],
+      "tags": [
+        "36x60",
+        "Orange Fins",
+        "SketchUp Pro",
+        "Enscape"
+      ],
+      "metaTags": [
+        "36×60",
+        "p8",
+        "orange fins",
+        "3D exterior"
+      ],
+      "primaryImage": "https://lh3.googleusercontent.com/d/1BINzVYC3BzGQhUm4Hf0z0K4i6Vj5iih-",
+      "galleryImages": [
+        "https://lh3.googleusercontent.com/d/1BINzVYC3BzGQhUm4Hf0z0K4i6Vj5iih-",
+        "https://lh3.googleusercontent.com/d/1iFBKTk78fgilKthny6FqCaXIlUipRJdL",
+        "https://lh3.googleusercontent.com/d/1jB4G2054z7VICF6g0uF3R2Uhjksam_po",
+        "https://lh3.googleusercontent.com/d/1SGEo_HaC5PuEHZWo3AZuSM9o9ynUMMq_",
+        "https://lh3.googleusercontent.com/d/1oWD-j7JyDPDwuwzmHU1ahsAZ5OlFAWbf",
+        "https://lh3.googleusercontent.com/d/11t3TElkb_NvhT2l1O_xXFMORNKgzQPt9"
+      ],
+      "cadPlans": [],
+      "projectUrl": "",
+      "assets": [],
+      "pinned": false,
+      "sortOrder": 8,
+      "trashed": false
+    },
+    {
+      "id": "g-brand",
+      "kind": "graphic",
+      "title": "HAN DĪD VISUALS — Official Brand Emblem",
+      "category": "Branding & Wallpapers",
+      "plotFormat": "Brand Identity",
+      "summary": "Signature matte-obsidian and brushed-gold circular brand crest created for HAN DĪD VISUALS.",
+      "challenge": "Distilling architectural precision and bold studio identity into a timeless monogram emblem.",
+      "solution": "Crafted clean vector geometry and metallic gold contrast in Adobe Illustrator and Photoshop.",
+      "tools": [
+        "Illustrator",
+        "Photoshop"
+      ],
+      "tags": [
+        "HDV",
+        "Logo",
+        "Brand Identity",
+        "Illustrator"
+      ],
+      "metaTags": [
+        "branding",
+        "emblem",
+        "gold"
+      ],
+      "primaryImage": "https://lh3.googleusercontent.com/d/1JyOchdYNsmfgekvnhyelPvlxZy9630h8",
+      "galleryImages": [
+        "https://lh3.googleusercontent.com/d/1JyOchdYNsmfgekvnhyelPvlxZy9630h8"
+      ],
+      "cadPlans": [],
+      "projectUrl": "",
+      "assets": [],
+      "pinned": true,
+      "sortOrder": 9,
+      "trashed": false
+    },
+    {
+      "id": "g-posters",
+      "kind": "graphic",
+      "title": "Commercial & Product Poster Collection",
+      "category": "Posters",
+      "plotFormat": "Social & Print Series",
+      "summary": "High-impact promotional posters spanning automotive, culinary, smart tech, furniture, and real estate campaigns.",
+      "challenge": "Capturing immediate scroll-stopping attention while keeping pricing, offers, and product details legible.",
+      "solution": "Designed dramatic lighting composites, custom typography, and color grading in Photoshop & Illustrator.",
+      "tools": [
+        "Photoshop",
+        "Illustrator"
+      ],
+      "tags": [
+        "Posters",
+        "Ferrari",
+        "Burger",
+        "Coffee",
+        "Smart Watch",
+        "Real Estate"
+      ],
+      "metaTags": [
+        "commercial poster",
+        "social media ad"
+      ],
+      "primaryImage": "https://lh3.googleusercontent.com/d/13aOfbvoV08Yamt5ZPUirByaiuIw2-Va0",
+      "galleryImages": [
+        "https://lh3.googleusercontent.com/d/13aOfbvoV08Yamt5ZPUirByaiuIw2-Va0",
+        "https://lh3.googleusercontent.com/d/1T4gfNSnwZj82hWxYhXHsLuv_s9NVNqiP",
+        "https://lh3.googleusercontent.com/d/1wapWTQ55dO49CYp7dkRucr1DLQPyRoMN",
+        "https://lh3.googleusercontent.com/d/1AoAj-PKIMzKqWSz3AGE02VlSpxHGWyR5",
+        "https://lh3.googleusercontent.com/d/1Ck1B5nlLkbUKIeUNTmm2x37FQTf-tDeb",
+        "https://lh3.googleusercontent.com/d/1ewCUbMsx6ukglH-3uJmvFlcVXx7m4PuE",
+        "https://lh3.googleusercontent.com/d/1O9GRIJrhi-OfrMeWUg1OVnuzIU-p_CIN"
+      ],
+      "cadPlans": [],
+      "projectUrl": "",
+      "assets": [],
+      "pinned": false,
+      "sortOrder": 10,
+      "trashed": false
+    },
+    {
+      "id": "g-ui",
+      "kind": "graphic",
+      "title": "E-Commerce & Product Landing Page UI Concepts",
+      "category": "UI / Web",
+      "plotFormat": "Web & UI Design",
+      "summary": "Interactive hero layouts and product showcase interfaces designed for Nike Footwear, Motorola, Gaming Consoles, and Culinary brands.",
+      "challenge": "Structuring bold hero typography, product focal points, and conversion CTAs across modern viewports.",
+      "solution": "Prototyped responsive grids and visual hierarchy in Figma, Photoshop, and Illustrator.",
+      "tools": [
+        "Figma",
+        "Photoshop",
+        "Illustrator"
+      ],
+      "tags": [
+        "UI / Web",
+        "Figma",
+        "Nike",
+        "Motorola",
+        "Gaming Console",
+        "Landing Page"
+      ],
+      "metaTags": [
+        "web design",
+        "ui ux",
+        "figma"
+      ],
+      "primaryImage": "https://lh3.googleusercontent.com/d/1vB6YimKgiOCrs_40kKZHJgDG4LWNONaT",
+      "galleryImages": [
+        "https://lh3.googleusercontent.com/d/1vB6YimKgiOCrs_40kKZHJgDG4LWNONaT",
+        "https://lh3.googleusercontent.com/d/1io0aFAaL0wcf-tjRgZwhXnoDcC03QEPc",
+        "https://lh3.googleusercontent.com/d/1xhoDFK-VPIIy4R39C6gkHdPFUeNxnK7W",
+        "https://lh3.googleusercontent.com/d/1aIGerknnCHIP5Csp7ehLpuG_Htlz70Vk"
+      ],
+      "cadPlans": [],
+      "projectUrl": "",
+      "assets": [],
+      "pinned": false,
+      "sortOrder": 11,
+      "trashed": false
+    },
+    {
+      "id": "g-mockups",
+      "kind": "graphic",
+      "title": "Device, Print & Social Presentation Mockups",
+      "category": "Mockups",
+      "plotFormat": "Brand Presentation",
+      "summary": "Photorealistic MacBook Pro, iPad Pro, iMac, smartphone case, notebook, and social feed presentation mockups.",
+      "challenge": "Presenting digital UI and print branding inside realistic real-world lighting and perspective.",
+      "solution": "Built smart-object perspective scenes and clean studio shadows in Adobe Photoshop.",
+      "tools": [
+        "Photoshop",
+        "Illustrator"
+      ],
+      "tags": [
+        "Mockups",
+        "MacBook",
+        "iPad",
+        "iPhone",
+        "Notebook"
+      ],
+      "metaTags": [
+        "psd mockup",
+        "presentation"
+      ],
+      "primaryImage": "https://lh3.googleusercontent.com/d/18xqGhbgaxZQp-sLxdMALpAQ0pbM3S7LA",
+      "galleryImages": [
+        "https://lh3.googleusercontent.com/d/18xqGhbgaxZQp-sLxdMALpAQ0pbM3S7LA",
+        "https://lh3.googleusercontent.com/d/144e-O5d4DmbvzUjORGu-YXPLcXIc_F_Q",
+        "https://lh3.googleusercontent.com/d/1nPV6ZK7dmfPYYtROVTGpYSfVP3ry6WSu",
+        "https://lh3.googleusercontent.com/d/1CFwUs2IHo_JQl-uQVRpsG_DKbQpBXeEE",
+        "https://lh3.googleusercontent.com/d/1bSy1M6u2BvzPJvscTRySmTqeRFK58Qiq"
+      ],
+      "cadPlans": [],
+      "projectUrl": "",
+      "assets": [],
+      "pinned": false,
+      "sortOrder": 12,
+      "trashed": false
+    },
+    {
+      "id": "g-card",
+      "kind": "graphic",
+      "title": "Executive Business Card & QR Identity",
+      "category": "Branding & Wallpapers",
+      "plotFormat": "Print & Identity",
+      "summary": "Matte-black and gold executive business card layout paired with scannable QR portfolio access and mobile wallpapers.",
+      "challenge": "Connecting physical print networking directly to live digital architectural and graphic portfolios.",
+      "solution": "Integrated high-contrast gold typography and direct QR routing in Illustrator & Photoshop.",
+      "tools": [
+        "Illustrator",
+        "Photoshop"
+      ],
+      "tags": [
+        "Business Card",
+        "QR Code",
+        "Wallpaper",
+        "Branding"
+      ],
+      "metaTags": [
+        "identity card",
+        "print design"
+      ],
+      "primaryImage": "https://lh3.googleusercontent.com/d/1WXg6qAxKpAOlogKLTLof3eCqNYjL_lVT",
+      "galleryImages": [
+        "https://lh3.googleusercontent.com/d/1WXg6qAxKpAOlogKLTLof3eCqNYjL_lVT",
+        "https://lh3.googleusercontent.com/d/1jstme8TBJ0EbFxhj9NJqX_81pRqWwS7C",
+        "https://lh3.googleusercontent.com/d/1-GMYdoMfFdyZSMcuvZDV2rcmIDfuRMpR",
+        "https://lh3.googleusercontent.com/d/1eZIfNWgtkec1G7wXS3GPivBxY_VWfDES"
+      ],
+      "cadPlans": [],
+      "projectUrl": "",
+      "assets": [],
+      "pinned": false,
+      "sortOrder": 13,
+      "trashed": false
+    }
+  ],
+  "inquiries": [],
+  "codeSnippets": [],
+  "settings": {
+    "lightMode": false
+  }
+}
