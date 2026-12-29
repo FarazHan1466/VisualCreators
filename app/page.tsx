@@ -384,9 +384,7 @@ const openProjectModal = (project: Project) => {
             <a href="#work" className="hover:text-white transition-colors">
               Work
             </a>
-            <a href="#services" className="hover:text-white transition-colors">
-              Services
-            </a>
+            
             <a href="#process" className="hover:text-white transition-colors">
               Process
             </a>
@@ -417,13 +415,7 @@ const openProjectModal = (project: Project) => {
             >
               Work
             </a>
-            <a
-              href="#services"
-              onClick={() => setMobileMenuOpen(false)}
-              className="hover:text-white transition-colors"
-            >
-              Services
-            </a>
+            
             <a
               href="#contact"
               onClick={() => setMobileMenuOpen(false)}
