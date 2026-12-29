@@ -8,14 +8,7 @@ const nextConfig: NextConfig = {
     unoptimized: true,
   },
   basePath: isProd ? "/VisualCreators" : "",
-  turbopack: {
-    rules: {
-      "*.css": {
-        loaders: ["@tailwindcss/turbopack"],
-        as: "*.css",
-      },
-    },
-  },
+  assetPrefix: isProd ? "/VisualCreators/" : "",
 };
 
 export default nextConfig;
