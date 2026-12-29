@@ -4,7 +4,6 @@ import { useState, useEffect, useRef, FormEvent } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Background3D from '../components/Background3D';
-import Services from "@/components/Services";
 
 const BASE_PATH = process.env.NODE_ENV === 'production' ? '/Visual-Creators' : '';
 
