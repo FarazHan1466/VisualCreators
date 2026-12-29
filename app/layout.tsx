@@ -18,8 +18,8 @@ export const metadata: Metadata = {
   ],
   authors: [{ name: 'Faraz Ahmed Han' }],
   icons: {
-    icon: '"images/logo.png',
-    apple: '"images/logo.png',
+    icon: 'images/logo.png',
+    apple: 'images/logo.png',
   },
   openGraph: {
     title: 'HDV · HAN DĪD Visuals — Visual Creators',
@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     type: 'website',
     images: [
       {
-        url: '"images/logo.png',
+        url: 'images/logo.png',
         width: 512,
         height: 512,
         alt: 'HDV · HAN DĪD Visuals Logo',
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     title: 'HDV · HAN DĪD Visuals — Visual Creators',
     description:
       '3D architectural exterior visualization, Blender modeling, and matte-minimalist graphic design.',
-    images: ['"images/logo.png'],
+    images: ['images/logo.png'],
   },
 };
 
