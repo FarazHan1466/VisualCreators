@@ -7,10 +7,7 @@ const nextConfig: NextConfig = {
   images: {
     unoptimized: true,
   },
-  basePath: isProd ? "/Visual-Creators" : "",
-  experimental: {
-    agentFeedback: true,
-  },
+  basePath: isProd ? "/VisualCreators" : "",
   turbopack: {
     rules: {
       "*.css": {
