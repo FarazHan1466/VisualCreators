@@ -4,6 +4,7 @@ import { useState, useEffect, useRef, FormEvent } from 'react';
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import Background3D from '../components/Background3D';
+import Services from "@/components/Services";
 
 const BASE_PATH = process.env.NODE_ENV === 'production' ? '/Visual-Creators' : '';
 
@@ -370,7 +371,7 @@ const openProjectModal = (project: Project) => {
             className="flex items-center gap-3 text-sm font-semibold tracking-[0.25em] uppercase text-white"
           >
             <img
-              src="images/logo.png"
+              src=""images/logo.png"
               alt="HAN DĪD Visuals"
               className="w-8 h-8 rounded-full object-cover"
             />
