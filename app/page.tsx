@@ -371,7 +371,7 @@ const openProjectModal = (project: Project) => {
             className="flex items-center gap-3 text-sm font-semibold tracking-[0.25em] uppercase text-white"
           >
             <img
-              src=""images/logo.png"
+              src="images/logo.png"
               alt="HAN DĪD Visuals"
               className="w-8 h-8 rounded-full object-cover"
             />
